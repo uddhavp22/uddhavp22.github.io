@@ -14,7 +14,8 @@ layout: default
       Research-wise, I'm currently really interested in
       <strong>representation learning</strong> (especially for the brain),
       <strong>brain-computer interfaces (BCIs)</strong>, as well as trying to learn more
-      about reinforcement learning.
+      about reinforcement learning. Lately that turned into
+      <a href="https://uddhavp22.github.io/robot-world-models/">a set of notebooks on robot control, world models and VLAs</a>.
     </p>
     <p>
       I've also recently been getting into more philosophy, so expect some writing
