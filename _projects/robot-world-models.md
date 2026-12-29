@@ -11,7 +11,7 @@ order: 1.5
 
 ## Motivation
 
-I thought world models and VLAs were interesting so I wanted to learn them in the simplest possible way, because compute is hard to get and it's hard to train these models at a meaningful scale here. I also didn't know much about robotics or control going in. So everything in this project is at toy size. There are thirteen notebooks that cover control, world models, LeWM and VLAs, and the code in them runs on a laptop.
+I thought world models and VLAs were interesting so I wanted to learn them in the simplest possible way. I also didn't know much about robotics or control going in. Compute is hard to get and it's hard to train these models at a meaningful scale here, which is a big reason I made everything small enough to run on a laptop. There are thirteen notebooks that cover control, world models, LeWM and VLAs.
 
 ## Two ways a robot can decide
 
@@ -64,9 +64,3 @@ The last result happens because the network that scores the imagined futures had
 ## Caveats
 
 These are toy-sized models on a toy table. The VLA knows 18 words and has no pretrained language or vision model inside it, so none of these numbers say anything about how the real systems compare.
-
-## Open questions
-
-1. How should the score be built so that it handles a new pair of words the way the VLA does?
-2. LeWM does badly on goals that are 50 steps away. Does planning in layers fix that, where the planner first picks a halfway point and then plans to it?
-3. Does any of this carry over to the real models? I haven't run SmolVLA or the official LeWM code yet.
