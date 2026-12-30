@@ -92,15 +92,15 @@
   }
 
   function report(n) {
-    var word = n === 1 ? " future" : " futures";
+    var word = n === 1 ? " rollout" : " rollouts";
     if (mode === "done") elStatus.textContent = "The block is on the goal. Drag the block or the goal to go again.";
     else if (mode === "waiting") elStatus.textContent = n === 1
-      ? "The one imagined future did not move the block closer, so the gripper waits."
+      ? "The one rollout did not move the block closer, so the gripper waits."
       : "None of the " + n + word + " moved the block closer, so the gripper waits.";
     else if (mode === "pushing") elStatus.textContent = "The best of " + n + word + " leaves the block " +
       dist(best.end[0], best.end[1], goal[0], goal[1]).toFixed(2) + " table widths from the goal.";
     else elStatus.textContent = "Drag the block, the gripper or the goal.";
-    elCount.textContent = decisions + (decisions === 1 ? " decision, " : " decisions, ") + imagined.toLocaleString() + " futures imagined";
+    elCount.textContent = decisions + (decisions === 1 ? " decision, " : " decisions, ") + imagined.toLocaleString() + " rollouts";
   }
 
   function restart() { warm = null; stepsLeft = 0; futures = []; best = null; mode = "thinking"; }
