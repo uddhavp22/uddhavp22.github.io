@@ -1,30 +1,20 @@
 ---
 title: "Triton NeuroTech Workshops"
 tags: [Teaching, EEG, EMG, Deep Learning]
-description: "Workshops I hosted for Triton NeuroTech this fall: EMG, EEG, and a 3 hour deep learning workshop for neuro AI."
+description: "Workshops I hosted for Triton NeuroTech: EMG, EEG, and a 3 hour deep learning workshop for neuro AI."
 status: Active
 started: 2026
 order: 0.6
 ---
 
-**[Triton NeuroTech ↗](https://tritonneurotech.com)**
+I hosted several workshops for [Triton NeuroTech](https://tritonneurotech.com) this fall, including EMG, EEG, and a 3 hour deep learning workshop for neuro AI.
 
-I hosted several workshops for [Triton NeuroTech](https://tritonneurotech.com) this fall. I'll put the PowerPoints up here shortly.
+I really wanted to build a foundational intuition for a lot of the concepts that we learn and use in neurotech and in the field. Admittedly it's really hard to do this in short lecture periods, and I ended up stuffing a whole year's worth of material into them. So the PowerPoints are going up here so people can go over them.
 
-## EMG
+I also learned a lot of manim from making these, and I think there needs to be more work on agents that can do "vibe animating". Overall it was super helpful.
 
-Surface EMG, from one muscle cell to a decoder. The workshop covers where the signal comes from, how electrodes and amplifiers record it, filtering and features, and then gesture classification and regression. It ends with Meta's emg2qwerty and emg2pose datasets.
+## Slides
 
-## EEG
-
-The physics of EEG, signal processing, and decoding. The workshop covers what produces the voltage on the scalp, how it's recorded, frequency analysis and motor imagery, artifacts and ICA, and then decoders and how to evaluate them. The examples use the BCI Competition IV 2a motor imagery dataset.
-
-## Deep learning for neuro AI
-
-A 3 hour workshop on modern machine learning for EEG. It has five parts:
-
-1. The decoding problem
-2. Supervised learning with EEGNet
-3. Pretraining and EEG foundation models
-4. Latent prediction with JEPAs and Laya
-5. World models
+- **EMG.** How surface EMG is recorded and decoded into gestures and hand pose, with Meta's emg2qwerty and emg2pose datasets as the examples. Coming soon.
+- **EEG.** Organized around one motor imagery problem, telling whether someone imagined moving their left or right hand from 22 scalp electrodes. Coming soon.
+- **Deep learning for neuro AI.** Goes from supervised EEG decoding with EEGNet to self-supervised learning, EEG foundation models, JEPAs and world models. Coming soon.

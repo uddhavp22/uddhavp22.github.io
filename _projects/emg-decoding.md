@@ -1,32 +1,44 @@
 ---
 title: "EMG Decoding with the Meta Neural Band"
 tags: [EMG, BCI, Triton NeuroTech]
-description: "Decoding the Meta Neural Band signal for Triton NeuroTech, where I'm project director this year. Gesture classifiers, smart home control, and now a realtime pose regression model."
+description: "Decoding the Meta Neural Band signal: gesture classifiers, smart home control, and now a realtime pose regression model."
 status: Active
 started: 2026
 order: 0.5
 ---
 
-**[Triton NeuroTech ↗](https://tritonneurotech.com)** · [this year's projects ↗](https://tritonneurotech.com/projects/)
+I'm the project director of [Triton NeuroTech](https://tritonneurotech.com) at UCSD this year, and I've been working on decoding the signal from the Meta Neural Band. We read the raw EMG from the band, which is 8 channels at 2048 Hz, and stream it over LSL so everything here runs live.
 
-## What I'm working on
+## Gesture classification
 
-I'm project director for [Triton NeuroTech](https://tritonneurotech.com) at UCSD this year, and a lot of my time has gone into decoding the signal from the Meta Neural Band. The band is a wristband that records surface EMG, which is the electrical activity of the forearm muscles that move the hand.
+The classifiers are trained on 200 ms windows of EMG after a 20–450 Hz band-pass and a 60 Hz notch. Calibration is a short recording of five gestures, which takes about 80 seconds, and the live prediction then drives a 3D hand.
 
-So far I've built:
+<figure style="max-width:320px; margin:1.5rem auto;">
+  <video controls muted playsinline preload="metadata" poster="{{ '/assets/video/emg-gesture-classifier.jpg' | relative_url }}" style="width:100%; border-radius:8px;">
+    <source src="{{ '/assets/video/emg-gesture-classifier.mp4' | relative_url }}" type="video/mp4">
+  </video>
+</figure>
 
-- Gesture classifiers
-- Smart home control from the band
-- A realtime pose regression model, which is what I'm working on now
+## Smart home control
 
-I'll write up the technical details later.
+The band controls WiZ smart bulbs directly over local Wi-Fi. A thumb tap turns a bulb on and off, a middle finger hold with a wrist roll dims it, and an index hold with a roll changes the colour.
+
+<figure style="max-width:320px; margin:1.5rem auto;">
+  <video controls muted playsinline preload="metadata" poster="{{ '/assets/video/emg-smart-lamp.jpg' | relative_url }}" style="width:100%; border-radius:8px;">
+    <source src="{{ '/assets/video/emg-smart-lamp.mp4' | relative_url }}" type="video/mp4">
+  </video>
+</figure>
+
+## Realtime pose regression
+
+Right now I'm working on a realtime pose regression model. A webcam tracks the hand to get joint angles as labels, and the model regresses those joint angles from the EMG so a 3D hand can follow the real one without the camera. This is still in progress.
 
 ## Other Triton NeuroTech projects
 
-There are five project teams this year, and they're all on the [Triton NeuroTech projects page](https://tritonneurotech.com/projects/).
+The other projects I'm working on this year are on the [Triton NeuroTech website](https://tritonneurotech.com/projects/):
 
-- [sEMG Supernumerary Robotic Arm](https://tritonneurotech.com/projects/semg-third-arm/): reads a full 3D hand pose from forearm muscle signals and uses it to drive an extra robotic arm.
-- [EEG Workload-Adaptive Control Interface](https://tritonneurotech.com/projects/workload-adaptive-interface/): a miniature car that reads the driver's mental workload from EEG and takes on more of the driving when they are overloaded.
-- [sEMG Soft-Exosuit for Hand Rehab and Learning](https://tritonneurotech.com/projects/semg-soft-exosuit/): a low-cost soft glove that helps the hand open and close, triggered by muscle signals from a forearm armband.
-- [Investigating Cheap EEG/EMG Systems](https://tritonneurotech.com/projects/brain-or-artifacts/): how much low-cost EEG can decode, and whether it's reading the brain or picking up blinks and muscle activity.
-- [Bio-plausible Learning vs Traditional Backpropagation](https://tritonneurotech.com/projects/bioplausible-learning-vs-backprop/): whether brain-like learning rules make a network see images more like a human brain does.
+- [sEMG supernumerary robotic arm](https://tritonneurotech.com/projects/semg-third-arm/)
+- [EEG workload-adaptive control interface](https://tritonneurotech.com/projects/workload-adaptive-interface/)
+- [sEMG soft exosuit for hand rehab](https://tritonneurotech.com/projects/semg-soft-exosuit/)
+- [Investigating cheap EEG/EMG systems](https://tritonneurotech.com/projects/brain-or-artifacts/)
+- [Bio-plausible learning vs backpropagation](https://tritonneurotech.com/projects/bioplausible-learning-vs-backprop/)
