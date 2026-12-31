@@ -34,6 +34,30 @@ layout: default
 <hr class="divider">
 
 <section class="section">
+  <h2>Now</h2>
+  <div class="now-grid">
+    <div class="now-card">
+      <div class="now-label">Reading</div>
+      <div class="now-value">Plato's <em>The Republic</em></div>
+    </div>
+    <div class="now-card">
+      <div class="now-label">Working on</div>
+      <div class="now-value">EEG foundation model representations</div>
+    </div>
+    <div class="now-card">
+      <div class="now-label">Playing</div>
+      <div class="now-value">Piano</div>
+    </div>
+    <div class="now-card">
+      <div class="now-label">Watching</div>
+      <div class="now-value">FC Barcelona</div>
+    </div>
+  </div>
+</section>
+
+<hr class="divider">
+
+<section class="section">
   <h2>Recent writing</h2>
   <ul class="post-list">
     {% for post in site.posts limit:3 %}
