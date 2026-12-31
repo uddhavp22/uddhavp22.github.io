@@ -80,10 +80,9 @@ body::after {
 .canopy {
   --horizon: calc(var(--scene) * 0.56);
   position: relative;
-  overflow: hidden;
   color: #f4ecdc;
   background:
-    linear-gradient(var(--bg), var(--bg)) bottom / 100% 3px no-repeat,
+    linear-gradient(var(--bg), var(--bg)) bottom / 100% 4px no-repeat,
     /* evening sky: a long, quiet climb from the warm horizon into the forest green */
     linear-gradient(to top,
       #dcaa8e 0,
@@ -110,8 +109,9 @@ body::after {
   position: absolute;
   left: 0;
   right: 0;
-  bottom: -1px;
-  height: calc(var(--scene) * 350 / 240);   /* the drawing carries clear sky above the ridges for the sun's glow */
+  /* overhangs the header by 2px so the parchment in the drawing, not a sub-pixel header edge, meets the page */
+  bottom: -2px;
+  height: calc(var(--scene) * 350 / 240 + 2px);   /* the drawing carries clear sky above the ridges for the sun's glow */
   background: url('../img/dusk.svg') repeat-x center bottom / auto 100%;
   pointer-events: none;
 }
@@ -192,7 +192,18 @@ a:focus-visible {
 /* ─────────────────────────────────────────
    Main
 ───────────────────────────────────────── */
-main { padding: 2rem 0 5rem; }
+main { padding: 2rem 0 2.5rem; }
+
+/* tailpiece: an ink sunflower closing every page, as at the end of a chapter */
+.tailpiece {
+  display: block;
+  width: 7.25rem;
+  height: auto;
+  margin: 3.5rem auto 0;
+  opacity: 0.92;
+  pointer-events: none;
+  user-select: none;
+}
 
 /* ─────────────────────────────────────────
    Typography
@@ -715,6 +726,7 @@ footer p {
   .canopy { --scene: 6.5rem; --sky: 0.85rem; }
   .canopy-home { --scene: 8.5rem; --sky: 1.1rem; padding-bottom: calc(var(--scene) + 2.25rem); }
   .bough { width: 8rem; }
+  .tailpiece { width: 5.75rem; margin-top: 2.75rem; }
 
   nav .container {
     flex-direction: column;
