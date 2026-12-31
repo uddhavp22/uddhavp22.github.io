@@ -14,7 +14,7 @@ permalink: /projects/
   <a href="{{ project.url | relative_url }}" class="project-card-link">
     <div class="project-card">
       {% if project.tags %}
-      <span class="project-tag">{{ project.tags | join: ' · ' }}</span>
+      <span class="project-tag">{{ project.tags | join: ', ' }}</span>
       {% endif %}
       <h3>{{ project.title }}</h3>
       <p class="project-desc">{{ project.description }}</p>
@@ -38,7 +38,7 @@ permalink: /projects/
       <em>arXiv preprint, 2026.</em>
     </p>
     <div class="pub-links">
-      <a href="https://arxiv.org/abs/2603.16281" target="_blank" rel="noopener">arXiv ↗</a>
+      <a href="https://arxiv.org/abs/2603.16281" target="_blank" rel="noopener">arXiv</a>
     </div>
   </div>
 </section>

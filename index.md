@@ -1,37 +1,7 @@
 ---
 layout: default
+home: true
 ---
-
-<section class="intro">
-  <h1>Hi, I'm Uddhav.</h1>
-  <div class="bio">
-    <p>
-      I'm currently a student at UCSD studying cognitive science and machine learning,
-      and minoring in data science. I love FC Barcelona, piano, cooking, baking, soccer,
-      chess, and painting.
-    </p>
-    <p>
-      Research-wise, I'm currently really interested in
-      <strong>representation learning</strong> (especially for the brain),
-      <strong>brain-computer interfaces (BCIs)</strong>, as well as trying to learn more
-      about reinforcement learning. I also made
-      <a href="https://uddhavp22.github.io/robot-world-models/">a set of notebooks on robot control, world models and VLAs</a>.
-    </p>
-    <p>
-      I've also recently been getting into more philosophy, so expect some writing
-      about that probably.
-    </p>
-  </div>
-
-  <div class="social-links">
-    <a href="https://github.com/uddhavp22" target="_blank" rel="noopener">GitHub ↗</a>
-    <a href="https://x.com/UddhavPanchava1" target="_blank" rel="noopener">Twitter ↗</a>
-    <a href="https://www.linkedin.com/in/uddhav-panchavati-4a7980270/" target="_blank" rel="noopener">LinkedIn ↗</a>
-    <a href="mailto:uddhavpanchavati@gmail.com">Email ↗</a>
-  </div>
-</section>
-
-<hr class="divider">
 
 <section class="section">
   <h2>Research interests</h2>
@@ -85,6 +55,6 @@ layout: default
     {% endfor %}
   </ul>
   <p style="margin-top: 1.2rem; font-size: 0.9rem;">
-    <a href="{{ '/blog' | relative_url }}">All posts →</a>
+    <a href="{{ '/blog' | relative_url }}">All posts</a>
   </p>
 </section>
