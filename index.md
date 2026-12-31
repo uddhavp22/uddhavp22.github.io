@@ -34,6 +34,20 @@ layout: default
 <hr class="divider">
 
 <section class="section">
+  <h2>Research interests</h2>
+  <ul class="interest-list">
+    <li>Representation learning in neural signals &amp; EEG</li>
+    <li>Foundation models for neuroscience</li>
+    <li>Brain-computer interfaces (BCIs)</li>
+    <li>Self-supervised learning &amp; JEPA-style architectures</li>
+    <li>World models for control</li>
+    <li>Computer vision</li>
+  </ul>
+</section>
+
+<hr class="divider">
+
+<section class="section">
   <h2>Now</h2>
   <div class="now-grid">
     <div class="now-card">
