@@ -1,18 +1,14 @@
 ---
 layout: default
-title: Projects & Research
+title: Projects
 permalink: /projects/
 ---
 
 <div class="blog-intro">
-  <h1>projects &amp; research</h1>
-  <p class="muted">
-    Things I'm building and questions I'm trying to answer.
-  </p>
+  <h1>Projects</h1>
 </div>
 
 <section class="section">
-  <h2>active</h2>
   {% assign sorted_projects = site.projects | sort: "order" %}
   {% for project in sorted_projects %}
   <a href="{{ project.url | relative_url }}" class="project-card-link">
@@ -22,7 +18,6 @@ permalink: /projects/
       {% endif %}
       <h3>{{ project.title }}</h3>
       <p class="project-desc">{{ project.description }}</p>
-      <div class="project-links"><span>read more →</span></div>
     </div>
   </a>
   {% endfor %}
@@ -31,7 +26,7 @@ permalink: /projects/
 <hr class="divider">
 
 <section class="section">
-  <h2>publications &amp; preprints</h2>
+  <h2>Publications</h2>
   <div class="pub-entry">
     <p class="pub-title">
       <a href="https://arxiv.org/abs/2603.16281" target="_blank" rel="noopener">

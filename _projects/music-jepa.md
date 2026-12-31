@@ -1,26 +1,12 @@
 ---
 title: "Automated Music Arrangement with JEPA"
 tags: [Music, AI, Self-Supervised Learning]
-description: "Using Joint Embedding Predictive Architectures (JEPA) to learn rich representations of musical structure for automated arrangement — given a melody or solo piano piece, produce a coherent multi-instrument arrangement."
+description: "Using a JEPA to learn representations of music for automated arrangement, where the model takes a melody or a solo piano piece and produces a multi-instrument arrangement."
 status: Active
 started: 2025
 order: 3
 ---
 
-## the idea
+The goal of this project is automated music arrangement. Given a melody or a solo piano piece, the model should produce an arrangement for multiple instruments.
 
-Music arrangement is the art of taking a piece — say, a melody or a solo piano score — and re-scoring it for a different ensemble or instrumentation. It requires understanding harmony, texture, phrasing, and the idiomatic capabilities of each instrument. It's also something I find genuinely beautiful when done well.
-
-The question this project asks: can a self-supervised model learn the kind of musical structure that would let it do this? Specifically, can Joint Embedding Predictive Architectures (JEPA) — which learn by predicting abstract representations of missing context rather than reconstructing raw signal — capture the hierarchical structure of music well enough to drive intelligent re-orchestration?
-
-## why JEPA?
-
-JEPA was originally proposed for vision (I-JEPA, V-JEPA) and has shown that predicting in latent space produces richer, more semantic representations than pixel-level reconstruction. The intuition maps well to music: you don't want a model obsessing over the exact timbre of a note — you want it to understand that a phrase is building toward resolution, or that the harmonic motion calls for a certain kind of voicing. Latent prediction seems like the right inductive bias.
-
-## progress
-
-[Write about where the project is now — dataset choices, architecture decisions, early results.]
-
-## open questions
-
-[What are the hardest open problems — representation, evaluation, something else?]
+I want to see if a JEPA can learn representations of music that are good enough to do this. A JEPA predicts the representation of the missing part of the input instead of reconstructing the raw signal, and in vision (I-JEPA, V-JEPA) this gave more semantic representations than pixel reconstruction. For arrangement the model needs to learn the harmony and phrasing of a piece more than the exact sound of each note, so latent prediction seems like the right fit.

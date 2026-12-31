@@ -5,7 +5,7 @@ permalink: /blog/
 ---
 
 <div class="blog-intro">
-  <h1>blog</h1>
+  <h1>Blog</h1>
   <p class="muted">
     Occasional writing on stuff I ponder about.
   </p>

@@ -3,7 +3,7 @@ layout: default
 ---
 
 <section class="intro">
-  <h1>hi, i'm uddhav.</h1>
+  <h1>Hi, I'm Uddhav.</h1>
   <div class="bio">
     <p>
       I'm currently a student at UCSD studying cognitive science and machine learning,
@@ -34,44 +34,7 @@ layout: default
 <hr class="divider">
 
 <section class="section">
-  <h2>research interests</h2>
-  <ul class="interest-list">
-    <li>Representation learning in neural signals &amp; EEG</li>
-    <li>Foundation models for neuroscience</li>
-    <li>Brain-computer interfaces (BCIs)</li>
-    <li>Self-supervised learning &amp; JEPA-style architectures</li>
-    <li>AI &amp; music generation</li>
-  </ul>
-</section>
-
-<hr class="divider">
-
-<section class="section">
-  <h2>now</h2>
-  <div class="now-grid">
-    <div class="now-card">
-      <div class="now-label">📖 reading</div>
-      <div class="now-value">Plato's <em>The Republic</em></div>
-    </div>
-    <div class="now-card">
-      <div class="now-label">🧠 working on</div>
-      <div class="now-value">EEG foundation model representations</div>
-    </div>
-    <div class="now-card">
-      <div class="now-label">🎹 playing</div>
-      <div class="now-value">Piano — whatever sounds nice</div>
-    </div>
-    <div class="now-card">
-      <div class="now-label">⚽ suffering through</div>
-      <div class="now-value">FC Barcelona (always)</div>
-    </div>
-  </div>
-</section>
-
-<hr class="divider">
-
-<section class="section">
-  <h2>recent writing</h2>
+  <h2>Recent writing</h2>
   <ul class="post-list">
     {% for post in site.posts limit:3 %}
     <li class="post-item">
@@ -84,6 +47,6 @@ layout: default
     {% endfor %}
   </ul>
   <p style="margin-top: 1.2rem; font-size: 0.9rem;">
-    <a href="{{ '/blog' | relative_url }}">all posts →</a>
+    <a href="{{ '/blog' | relative_url }}">All posts →</a>
   </p>
 </section>

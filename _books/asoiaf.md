@@ -6,15 +6,3 @@ genre: "fantasy"
 badge: "read"
 blurb: "this was so good, pls drop winds"
 ---
-
-## what makes it special
-
-[Write about what draws you to ASOIAF — the world-building, the characters, the political complexity.]
-
-## thoughts
-
-[Anything you want to say about the series, specific books, characters, theories.]
-
-## on the wait
-
-[Write about waiting for *The Winds of Winter*. It's a whole thing.]

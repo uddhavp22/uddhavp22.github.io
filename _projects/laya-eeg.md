@@ -9,11 +9,11 @@ order: 1
 
 *Note: Assuming you have read Laya/ know a little about EEG Foundation Models*
 
-## motivation
+## Motivation
 
 The main goal of this project is to be an extension of the original Laya model and to address some of the model's weaknesses. The biggest setback behind Laya is its performance on BCI tasks, where the improvements aren't statistically significant compared to all of the baseline models, and all of the models perform terribly. So the key goal of this project is to figure out a way to improve the model's performance by updating the pretraining recipe instead of making a better classification head. We could also just say the goal is to improve linear probe performance, but I have more thoughts on the practicality of evaluating EEG foundation models via linear probing.
 
-## approach
+## Approach
 
 For BCI tasks, I think the biggest setbacks EEGFMs have are spatial mixing and patient generalization. So to condition the model to be better about these things, the intuitive answer is to add some auxiliary tasks tailored to those setbacks.
 
@@ -25,13 +25,13 @@ Things to try include: (**bold** is what I think is probably the move)
 - **Regression on patient age**
 - Maybe for HBN data during pretraining, try to predict some other patient-specific attribute
 
-## progress
+## Progress
 
 Running experiments right now for the auxiliary tasks.
 
 > *"Stay tuned everybody" — Saarang*
 
-## open questions
+## Open questions
 
 Everything is up in the air bro this stuff is hard.
 
