@@ -22,7 +22,7 @@ home: true
   <div class="now-grid">
     <div class="now-card">
       <div class="now-label">Reading</div>
-      <div class="now-value">Plato's <em>The Republic</em></div>
+      <div class="now-value"><em>The Prince</em> and <em>The Sparrow</em></div>
     </div>
     <div class="now-card">
       <div class="now-label">Working on</div>

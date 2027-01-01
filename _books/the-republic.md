@@ -1,9 +1,9 @@
 ---
 title: The Republic
 author: Plato, Translated by Allan Bloom
-status: currently reading
+status: previously reading
 genre: philosophy
-badge: reading
+badge: paused
 blurb: This boy socrates is always debating some dude and dropping bars
 ---
 

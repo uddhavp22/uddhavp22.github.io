@@ -15,13 +15,11 @@ permalink: /reading/
   <h2>Currently reading</h2>
   {% assign current = site.books | where: "status", "currently reading" %}
   {% for book in current %}
-  <a href="{{ book.url | relative_url }}" class="book-card-link">
-    <div class="currently-reading">
-      <div class="book-title" style="font-size: 1.05rem; margin-bottom: 0.25rem;">{{ book.title }}</div>
-      <div class="book-author" style="font-size: 0.88rem;">{{ book.author }}</div>
-      {% if book.blurb %}<div class="book-note" style="margin-top: 0.6rem;">{{ book.blurb }}</div>{% endif %}
-    </div>
-  </a>
+  <div class="currently-reading">
+    <div class="book-title" style="font-size: 1.05rem; margin-bottom: 0.25rem;">{{ book.title }}</div>
+    <div class="book-author" style="font-size: 0.88rem;">{{ book.author }}</div>
+    {% if book.blurb %}<div class="book-note" style="margin-top: 0.6rem;">{{ book.blurb }}</div>{% endif %}
+  </div>
   {% endfor %}
 </section>
 
